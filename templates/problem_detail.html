@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<article class="problem-detail">
+  <h2>{{ problem.id }}. {{ problem.title }}</h2>
+  <section class="statement">
+    <h3>Problem Statement</h3>
+    <p>{{ problem.description }}</p>
+  </section>
+  <section class="code">
+    <h3>C++ Solution</h3>
+    <pre><code class="language-cpp">{{ problem.code_cpp }}</code></pre>
+  </section>
+  <p><a href="{{ url_for('index') }}">Back to all problems</a></p>
+</article>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>All Problems</h2>
+<ul class="problem-list">
+  {% for p in problems %}
+  <li>
+    <a href="{{ url_for('problem_detail', problem_id=p.id) }}">{{ p.id }}. {{ p.title }}</a>
+  </li>
+  {% endfor %}
+</ul>
+{% endblock %}
